@@ -332,7 +332,7 @@ footer a { color: #cfd8ff; }
 .card.pkg .pkg-hrs { color: var(--muted); font-weight: 600; font-size: 1rem; margin: 0 0 .7rem; }
 .card.pkg .pkg-price { font-family: var(--font-display); font-size: 3.4rem; line-height: 1; color: var(--navy); margin: 0 0 1.6rem; font-weight: 600; }
 .card.pkg .checks { padding-top: 1.3rem; border-top: 1px solid rgba(10, 20, 80, .1); margin-bottom: 1.8rem; flex: 1; }
-.card.pkg .btn { align-self: flex-start; }
+.card.pkg .btn { align-self: center; }
 .card.pkg.featured { background: linear-gradient(150deg, var(--navy), #14307f); border: 0; color: #dfe6ff; box-shadow: 0 18px 40px rgba(10, 20, 80, .22); }
 .card.pkg.featured h3, .card.pkg.featured .pkg-price { color: #fff; }
 .card.pkg.featured .pkg-hrs { color: #b8c4f5; }
