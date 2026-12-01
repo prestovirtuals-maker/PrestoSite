@@ -3,7 +3,7 @@
  * Receives messages from the website chat, saves each one as a row in this Google Sheet,
  * and emails it to you. Paste this whole file into Extensions > Apps Script (see SETUP.md).
  */
-const OWNER_EMAIL = 'prestovirtuals@gmail.com';   // where new messages are emailed
+const OWNER_EMAIL = 'info@prestovirtuals.ca';   // where new messages are emailed
 const SHEET_NAME = 'Leads';                        // tab that is created automatically
 const HEADERS = ['Received', 'Name', 'Email', 'Phone', 'Question / message', 'Page', 'Status'];
 
@@ -35,7 +35,7 @@ function doPost(e) {
     MailApp.sendEmail({
       to: OWNER_EMAIL,
       replyTo: email,                                                       // just hit Reply to answer the visitor
-      subject: 'New website message from ' + name.replace(/[\r\n]+/g, ' '),
+      subject: (message.indexOf('REFERRAL SUBMISSION') === 0 ? 'New referral from ' : 'New website message from ') + name.replace(/[\r\n]+/g, ' '),
       body: 'You have a new message from your website chat.\n\n' +
             'Name: ' + name + '\n' +
             'Email: ' + email + '\n' +

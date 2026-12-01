@@ -35,3 +35,5 @@
 html:not(.rf-js) .rf-form { display: block; }
 html:not(.rf-js) .rf-progress, html:not(.rf-js) .rf-count, html:not(.rf-js) #rf-next, html:not(.rf-js) #rf-back, html:not(.rf-js) .rf-key { display: none; }
 @media (max-width: 560px) { .rf-form { padding: 1.6rem 1.2rem 1.4rem; } .rf-nav .btn { flex: 1 1 auto; } }
+
+.rf-terms { max-width: 560px; margin: -.6rem auto 1.8rem; padding: .9rem 1rem; border-radius: 12px; background: rgba(224, 185, 90, .2); border: 1px solid rgba(224, 185, 90, .55); font-size: .98rem !important; text-align: left; }

@@ -592,3 +592,5 @@ h1, h2, h3, h4, .pkg-price { font-variant-ligatures: none; font-feature-settings
 .ref-foot p { margin: 0; color: #dfe6ff; line-height: 1.65; max-width: 62ch; }
 .ref-foot strong { color: #fff; }
 .ref-foot .btn { flex: 0 0 auto; }
+
+.ref-foot .ref-terms { margin-top: .7rem; font-size: .9rem; color: #b9c6f0; }
