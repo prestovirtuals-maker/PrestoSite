@@ -601,3 +601,4 @@ h1, h2, h3, h4, .pkg-price { font-variant-ligatures: none; font-feature-settings
 .card.addon .addon-sub { margin-top: 2rem; }
 
 .card.svc .pill-light { align-self: flex-start; margin-bottom: .9rem; color: var(--blue); border-color: rgba(0, 68, 170, .45); background: rgba(0, 68, 170, .06); }
+.card.pkg .checks { align-content: start; }
