@@ -594,3 +594,5 @@ h1, h2, h3, h4, .pkg-price { font-variant-ligatures: none; font-feature-settings
 .ref-foot .btn { flex: 0 0 auto; }
 
 .ref-foot .ref-terms { margin-top: .7rem; font-size: .9rem; color: #b9c6f0; }
+
+.web-mgmt { max-width: 760px; margin: 1rem auto 0; padding: .9rem 1.2rem; border-radius: 12px; background: rgba(0, 68, 170, .07); border: 1px solid rgba(0, 68, 170, .2); font-size: 1rem; }
