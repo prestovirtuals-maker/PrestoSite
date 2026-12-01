@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Refer a Client | Presto Virtual Assistance Services</title>
+  <meta name="description" content="Refer a new client to Presto Virtual Assistance Services and receive 2 hours of general admin support with one of our professional virtual assistants when they sign on.">
+  <meta name="theme-color" content="#0a1450">
+  <link rel="canonical" href="https://prestovirtuals.ca/referral.html">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="apple-touch-icon" href="assets/icon-180.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Refer a Client | Presto Virtual Assistance Services">
+  <meta property="og:url" content="https://prestovirtuals.ca/referral.html">
+  <meta property="og:image" content="https://prestovirtuals.ca/assets/og-logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=20261130a">
+  <link rel="stylesheet" href="css/referral.css?v=20261130a">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="index.html" aria-label="Presto Virtuals, Virtual Assistant Services, home">
+        <img src="assets/logo-full.svg" alt="Presto Virtuals: Virtual Assistant Services" width="182" height="54">
+      </a>
+      <button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html#services">Services</a></li>
+        <li><a href="index.html#packages">Packages</a></li>
+        <li><a href="pricing.html">Compare plans</a></li>
+        <li><a href="index.html#how">How it works</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#faq">FAQ</a></li>
+        <li><a href="index.html#testimonials">Testimonials</a></li>
+        <li><a class="btn btn-primary btn-sm" href="index.html#contact">Get in touch</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="band rf-band">
+      <div class="container rf-wrap">
+        <div class="rf-intro" id="rf-intro">
+          <span class="eyebrow eyebrow-big">Referral bonus</span>
+          <h1 class="pg-title">We're looking for other customers like you!</h1>
+          <p>Referrals are the key to any successful business, and referrals are rewarded. Refer a new client and save! When your referral becomes our client, you'll receive <strong>2 hours of general admin support</strong> with one of our professional virtual assistants. Now that's a great deal!</p>
+          <ol class="rf-how">
+            <li><b>Tell us who to contact.</b> It takes about a minute.</li>
+            <li><b>We reach out</b> and see how we can help them.</li>
+            <li><b>They become a client</b> and you receive 2 hours of general admin support.</li>
+          </ol>
+          <button type="button" class="btn btn-gold" id="rf-start">Refer a client</button>
+        </div>
+
+        <form class="rf-form" id="rf-form" novalidate aria-label="Referral form">
+          <div class="rf-progress" aria-hidden="true"><span id="rf-bar"></span></div>
+          <p class="rf-count" id="rf-count" aria-live="polite"></p>
+
+          <fieldset class="rf-step" data-step="1">
+            <legend><label for="f-name">What's your name? <span class="rf-req">*</span></label></legend>
+            <input id="f-name" name="name" type="text" autocomplete="name" maxlength="100" required placeholder="Your full name">
+          </fieldset>
+
+          <fieldset class="rf-step" data-step="2">
+            <legend><label for="f-email">What's your email? <span class="rf-req">*</span></label></legend>
+            <p class="rf-hint">So we can let you know when your reward is ready.</p>
+            <input id="f-email" name="email" type="email" autocomplete="email" maxlength="200" required placeholder="you@example.com">
+          </fieldset>
+
+          <fieldset class="rf-step" data-step="3">
+            <legend><label for="f-rname">Who would you like to refer? <span class="rf-req">*</span></label></legend>
+            <p class="rf-hint">Their full name.</p>
+            <input id="f-rname" name="rname" type="text" maxlength="100" required placeholder="Their full name">
+          </fieldset>
+
+          <fieldset class="rf-step" data-step="4">
+            <legend><label for="f-remail">What's their email? <span class="rf-req">*</span></label></legend>
+            <input id="f-remail" name="remail" type="email" maxlength="200" required placeholder="them@example.com">
+          </fieldset>
+
+          <fieldset class="rf-step" data-step="5">
+            <legend><label for="f-rphone">What's their phone number? <span class="rf-opt">(optional)</span></label></legend>
+            <input id="f-rphone" name="rphone" type="tel" autocomplete="off" maxlength="40" placeholder="(555) 555-5555">
+          </fieldset>
+
+          <fieldset class="rf-step" data-step="6">
+            <legend><label for="f-note">What might they need help with? <span class="rf-opt">(optional)</span></label></legend>
+            <p class="rf-hint">Their business, and anything that would help us reach out well. For example admin, social media or tech tasks.</p>
+            <textarea id="f-note" name="note" rows="4" maxlength="800" placeholder="Type your answer here"></textarea>
+          </fieldset>
+
+          <fieldset class="rf-step" data-step="7">
+            <legend>One last thing</legend>
+            <label class="rf-check"><input type="checkbox" id="f-ok" name="ok" required> <span>I've let this person know I'm referring them, and they're happy to hear from Presto. <span class="rf-req">*</span></span></label>
+            <p class="rf-hint">We use these details only to follow up on this referral, as described in our <a href="privacy.html" target="_blank" rel="noopener">Privacy Policy</a>.</p>
+          </fieldset>
+
+          <div class="rf-hp" aria-hidden="true"><label>Leave this empty <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+
+          <p class="rf-error" id="rf-error" role="alert" hidden></p>
+          <div class="rf-nav">
+            <button type="button" class="btn btn-ghost rf-back" id="rf-back">&larr; Back</button>
+            <button type="button" class="btn btn-gold" id="rf-next">OK</button>
+            <button type="submit" class="btn btn-gold" id="rf-submit">Submit referral</button>
+          </div>
+          <p class="rf-key" id="rf-key">press <b>Enter</b> &#8629;</p>
+        </form>
+
+        <div class="rf-done" id="rf-done" role="status" hidden>
+          <h2>Thank you!</h2>
+          <p id="rf-done-msg">We've received your referral and will reach out shortly. When they become our client, we'll get in touch about your 2 hours of general admin support.</p>
+          <p><a class="btn btn-gold" href="index.html">Back to the main site</a></p>
+        </div>
+
+        <div class="rf-fallback" id="rf-fallback" hidden>
+          <h2>We couldn't send that automatically</h2>
+          <p>Please tap below to email your referral to us instead. Your answers are already filled in.</p>
+          <p><a class="btn btn-gold" id="rf-mailto" href="#">Email your referral</a></p>
+        </div>
+        <noscript><p class="rf-error">This form needs JavaScript. Please email your referral to <a href="mailto:info@prestovirtuals.ca">info@prestovirtuals.ca</a>.</p></noscript>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container foot">
+      <span>&copy; 2013 Presto Virtual Assistance Services. All rights reserved.<br>Providing professional business support services since 2013.</span>
+      <a href="#" data-cookie-settings>Cookie settings</a>
+      <a href="index.html">&larr; Back to main site</a>
+    </div>
+  </footer>
+
+  <div class="cookie-note" id="cookie-note" role="region" aria-label="Cookie notice" hidden>
+    <p class="cookie-msg">We use essential cookies and browser storage to keep this site working, and may add basic analytics to improve it. You can <a href="#cookie-optout" id="cookie-optout">opt out of non-essential cookies</a> at any time. See our <a href="privacy.html">Privacy Policy</a>.</p>
+    <p class="cookie-status" role="status" aria-live="polite"></p>
+    <div class="cookie-actions"><button type="button" class="btn btn-gold" id="cookie-ok">Got it</button></div>
+  </div>
+
+  <script src="js/main.js?v=20261130a"></script>
+  <script src="js/chat-config.js?v=20261130a"></script>
+  <script src="js/chat.js?v=20261130a" defer></script>
+  <script src="js/referral.js?v=20261130a" defer></script>
+  <script src="js/consent.js?v=20261130a"></script>
+</body>
+</html>

@@ -584,3 +584,11 @@ h1, h2, h3, h4, .pkg-price { font-variant-ligatures: none; font-feature-settings
 .cmp-table thead th .cmp-offer[hidden] { display: none; }
 .cmp-table thead th .cmp-offer small { display: block; font-size: .7rem; font-weight: 700; opacity: .85; }
 .cmp-table thead th { vertical-align: top; }
+
+/* Referral bonus in the footer */
+.ref-foot { display: flex; align-items: center; justify-content: space-between; gap: 1.6rem 2.4rem; flex-wrap: wrap; padding-top: 2.4rem; padding-bottom: 2rem; margin-bottom: 1.4rem; border-bottom: 1px solid rgba(255, 255, 255, .16); }
+.ref-foot-text { flex: 1 1 420px; }
+.ref-foot h2 { font-family: var(--font-head, inherit); font-size: clamp(1.4rem, 3vw, 1.8rem); color: var(--gold); margin: 0 0 .5rem; }
+.ref-foot p { margin: 0; color: #dfe6ff; line-height: 1.65; max-width: 62ch; }
+.ref-foot strong { color: #fff; }
+.ref-foot .btn { flex: 0 0 auto; }
