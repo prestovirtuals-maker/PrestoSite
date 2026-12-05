@@ -615,12 +615,14 @@ h1, h2, h3, h4, .pkg-price { font-variant-ligatures: none; font-feature-settings
 
 .cl-form { text-align: center; min-height: 0; }
 
-/* Make the EmailOctopus popup smaller */
-.modal-container[data-form] .modal-container-inner { max-width: 400px !important; padding: 16px !important; }
-.modal-container[data-form] .modal-container-inner > div { max-height: 82vh !important; overflow-y: auto !important; }
-.modal-container[data-form] .eo-image img { width: 34% !important; height: auto !important; }
-.modal-container[data-form] .nurture-container h1, .modal-container[data-form] .nurture-container h2 { font-size: 1.35rem !important; line-height: 1.2 !important; }
+/* EmailOctopus popup: compact, centred, fields fill the width */
+.modal-container[data-form] .modal-container-inner { width: calc(100vw - 44px) !important; max-width: 460px !important; padding: 22px 26px !important; box-sizing: border-box !important; }
+.modal-container[data-form] .modal-container-inner > div { width: 100% !important; max-height: 85vh !important; overflow-y: auto !important; }
+.modal-container[data-form] .nurture-container, .modal-container[data-form] .nurture-container > * { width: 100% !important; max-width: 100% !important; box-sizing: border-box !important; }
+.modal-container[data-form] .nurture-container { text-align: center !important; }
+.modal-container[data-form] .eo-image { text-align: center !important; }
+.modal-container[data-form] .eo-image img { width: 38% !important; max-width: 170px !important; height: auto !important; margin: 0 auto !important; display: inline-block !important; }
+.modal-container[data-form] .nurture-container h1, .modal-container[data-form] .nurture-container h2 { font-size: 1.45rem !important; line-height: 1.2 !important; }
 .modal-container[data-form] .nurture-container p { font-size: .95rem !important; }
-
-.foot-signup { background: var(--gold); color: #1a1405; border: 0; border-radius: 999px; padding: .55rem 1.1rem; font: inherit; font-weight: 800; cursor: pointer; }
-.foot-signup:hover { background: #f2d27f; }
+.modal-container[data-form] input[type="text"], .modal-container[data-form] input[type="email"], .modal-container[data-form] input:not([type]) { width: 100% !important; max-width: 100% !important; box-sizing: border-box !important; }
+.modal-container[data-form] button[type="submit"], .modal-container[data-form] input[type="submit"] { width: 100% !important; box-sizing: border-box !important; }
