@@ -614,3 +614,10 @@ h1, h2, h3, h4, .pkg-price { font-variant-ligatures: none; font-feature-settings
 .cl-note { margin-top: 1rem; font-size: .9rem; color: var(--muted, #5b6690); }
 
 .cl-form { text-align: center; min-height: 0; }
+
+/* Make the EmailOctopus popup smaller */
+.modal-container[data-form] .modal-container-inner { max-width: 400px !important; padding: 16px !important; }
+.modal-container[data-form] .modal-container-inner > div { max-height: 82vh !important; overflow-y: auto !important; }
+.modal-container[data-form] .eo-image img { width: 34% !important; height: auto !important; }
+.modal-container[data-form] .nurture-container h1, .modal-container[data-form] .nurture-container h2 { font-size: 1.35rem !important; line-height: 1.2 !important; }
+.modal-container[data-form] .nurture-container p { font-size: .95rem !important; }
