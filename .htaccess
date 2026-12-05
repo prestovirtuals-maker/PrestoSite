@@ -9,6 +9,14 @@ RewriteRule ^(.*)$ https://%1/$1 [L,R=301]
 
 DirectoryIndex index.html
 
+# Serve Markdown to agents that ask for it (Accept: text/markdown)
+<IfModule mod_rewrite.c>
+  RewriteCond %{HTTP:Accept} text/markdown [NC]
+  RewriteRule ^(index\.html)?$ /index.md [L]
+</IfModule>
+AddType "text/markdown; charset=utf-8" .md
+AddType "text/plain; charset=utf-8" .txt
+
 # Hide the .git folder and repo files from the web
 RedirectMatch 404 /\.git
 RedirectMatch 404 ^/README\.md$
@@ -34,4 +42,9 @@ RedirectMatch 404 ^/google-apps-script
 <IfModule mod_headers.c>
   Header set X-Content-Type-Options "nosniff"
   Header set Referrer-Policy "strict-origin-when-cross-origin"
+  # Point agents at llms.txt and the Markdown version of the homepage
+  <FilesMatch "^(index\.html|index\.md)$">
+    Header set Link "</llms.txt>; rel=\"describedby\"; type=\"text/plain\", </index.md>; rel=\"alternate\"; type=\"text/markdown\""
+    Header append Vary "Accept"
+  </FilesMatch>
 </IfModule>

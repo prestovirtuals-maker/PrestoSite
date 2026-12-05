@@ -1,0 +1,16 @@
+# Presto Virtual Assistance Services
+
+> Presto Virtual Assistance Services (Mississauga, Ontario; serving Canada and the USA since 2013) provides administrative support, social media management and tech tasks, including website design, to busy business owners, professionals and teams. Prices are the same in CAD or USD.
+
+## Key pages
+- [Home](https://prestovirtuals.ca/): services, packages, how it works, FAQ ([Markdown version](https://prestovirtuals.ca/index.md))
+- [Compare plans](https://prestovirtuals.ca/pricing.html): side-by-side admin and social media package comparison with prices
+- [About us](https://prestovirtuals.ca/about.html): who we are, mission and values
+- [Contact](https://prestovirtuals.ca/contact.html): email, booking link, hours
+- [Refer a client](https://prestovirtuals.ca/referral.html): referral reward for new clients
+- [Privacy policy](https://prestovirtuals.ca/privacy.html): PIPEDA-aligned privacy policy
+
+## Contact
+- Email: info@prestovirtuals.ca
+- Book a free 30-minute call: https://calendly.com/presto_virtual/30min
+- Hours: Mon to Fri, 9am to 5pm ET
