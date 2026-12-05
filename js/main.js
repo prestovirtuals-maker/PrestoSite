@@ -58,9 +58,10 @@
       href: '#social-packages', cta: 'See social plans &darr;' }
   ];
   if (bar && bar.hasAttribute('data-cyber')) {
-    var nowT = Date.now();
+    var nowT = Date.now(), promoActive = false;
     PROMO_PHASES.forEach(function (ph) {
       if (nowT >= new Date(ph.start).getTime() && nowT < new Date(ph.end).getTime()) {
+        promoActive = true;
         bar.setAttribute('data-sale-end', ph.end);
         bar.setAttribute('aria-label', ph.label);
         var msg = bar.querySelector('.promo-inner p');
@@ -70,6 +71,22 @@
         promoKey = ph.key;
       }
     });
+    /* No active promo: the bar invites visitors to get the free checklist instead */
+    if (!promoActive) {
+      bar.removeAttribute('data-sale-end');
+      bar.setAttribute('aria-label', 'Free Delegation Checklist');
+      var m2 = bar.querySelector('.promo-inner p');
+      if (m2) m2.innerHTML = '<strong>Free download:</strong> The Delegation Checklist, 27 tasks you shouldn\'t be doing yourself';
+      var l2 = bar.querySelector('.promo-link');
+      if (l2) {
+        l2.setAttribute('href', '#checklist');
+        l2.setAttribute('data-signup', '');
+        l2.setAttribute('data-eo-form-toggle-id', '0a3f195c-efff-11f0-9e83-f76055af10fa');
+        l2.innerHTML = 'Get the checklist &rarr;';
+      }
+      promoKey = 'promoClosedSignup';
+      bar.hidden = false;
+    }
   }
   /* Elements with data-offer-start / data-offer-end are only shown inside that window */
   document.querySelectorAll('[data-offer-end]').forEach(function (el) {
