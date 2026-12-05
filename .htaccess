@@ -22,6 +22,13 @@ RedirectMatch 404 /\.git
 RedirectMatch 404 ^/README\.md$
 RedirectMatch 404 ^/google-apps-script
 
+# Keep the checklist download out of search results (it is the signup freebie)
+<IfModule mod_headers.c>
+  <FilesMatch "^delegation-checklist\.pdf$">
+    Header set X-Robots-Tag "noindex, nofollow"
+  </FilesMatch>
+</IfModule>
+
 # Compression
 <IfModule mod_deflate.c>
   AddOutputFilterByType DEFLATE text/html text/css application/javascript image/svg+xml application/json
