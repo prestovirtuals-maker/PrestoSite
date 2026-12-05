@@ -612,3 +612,5 @@ h1, h2, h3, h4, .pkg-price { font-variant-ligatures: none; font-feature-settings
 .cl-wrap h2 { margin-bottom: .6rem; }
 .cl-form { margin: 1.4rem auto 0; max-width: 520px; text-align: left; min-height: 120px; }
 .cl-note { margin-top: 1rem; font-size: .9rem; color: var(--muted, #5b6690); }
+
+.cl-form { text-align: center; min-height: 0; }
