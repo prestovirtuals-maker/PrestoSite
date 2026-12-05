@@ -607,3 +607,8 @@ h1, h2, h3, h4, .pkg-price { font-variant-ligatures: none; font-feature-settings
 .legal a.btn { text-decoration: none; }
 .legal a.btn-primary { color: #fff; }
 .legal a.btn-gold { color: #1a1405; }
+
+.cl-wrap { max-width: 640px; text-align: center; }
+.cl-wrap h2 { margin-bottom: .6rem; }
+.cl-form { margin: 1.4rem auto 0; max-width: 520px; text-align: left; min-height: 120px; }
+.cl-note { margin-top: 1rem; font-size: .9rem; color: var(--muted, #5b6690); }
